@@ -80,7 +80,7 @@ namespace depth_anything
         std::string MakeEnginePathFromOnnx(const std::string& onnxPath)
         {
             std::filesystem::path enginePath(onnxPath);
-            enginePath.replace_extension(".engine");
+            enginePath.replace_extension(".trt");
             return enginePath.string();
         }
 

@@ -213,7 +213,7 @@ nvinfer1::ICudaEngine* buildEngineFromOnnx(const std::string& onnxFile, nvinfer1
     }
 
     nvinfer1::IHostMemory* serializedModel = engine->serialize();
-    std::string engineFile = onnxFile.substr(0, onnxFile.find_last_of('.')) + ".engine";
+    std::string engineFile = onnxFile.substr(0, onnxFile.find_last_of('.')) + ".trt";
     std::ofstream p(engineFile, std::ios::binary);
     if (!p)
     {

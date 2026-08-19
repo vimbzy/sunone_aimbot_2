@@ -581,13 +581,13 @@ void TrtDetector::loadEngine(const std::string& modelFile)
     std::filesystem::path modelPath(modelFile);
     std::string extension = modelPath.extension().string();
 
-    if (extension == ".engine")
+    if (extension == ".trt")
     {
         engineFilePath = modelFile;
     }
     else if (extension == ".onnx")
     {
-        engineFilePath = modelPath.replace_extension(".engine").string();
+        engineFilePath = modelPath.replace_extension(".trt").string();
 
         if (!fileExists(engineFilePath))
         {
