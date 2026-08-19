@@ -497,12 +497,12 @@ std::string replace_extension(const std::string& filename, const std::string& ne
 
 std::vector<std::string> getModelFiles()
 {
-    return GetModelFilesByExt({ ".engine", ".onnx" });
+    return GetModelFilesByExt({ ".trt", ".onnx" });
 }
 
 std::vector<std::string> getEngineFiles()
 {
-    return GetModelFilesByExt({ ".engine" });
+    return GetModelFilesByExt({ ".trt" });
 }
 
 std::vector<std::string> getOnnxFiles()
@@ -512,7 +512,7 @@ std::vector<std::string> getOnnxFiles()
 
 std::vector<std::string> getAvailableDepthModels()
 {
-    return GetModelFilesByExtInDir("depth_models", { ".engine", ".onnx", ".trt", ".plan" });
+    return GetModelFilesByExtInDir("depth_models", { ".trt", ".onnx", ".plan" });
 }
 
 std::vector<std::string>::difference_type getModelIndex(const std::vector<std::string>& engine_models)

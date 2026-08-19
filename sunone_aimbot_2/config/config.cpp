@@ -161,7 +161,7 @@ bool Config::loadConfig(const std::string& filename)
 #endif
 
 #ifdef USE_CUDA
-        ai_model = "sunxds_0.5.6.engine";
+        ai_model = "sunxds_0.5.6.trt";
 #else
         ai_model = "sunxds_0.5.6.onnx";
 #endif
@@ -209,7 +209,7 @@ bool Config::loadConfig(const std::string& filename)
 
         // Depth
         depth_inference_enabled = true;
-        depth_model_path = "depth_anything_v2.engine";
+        depth_model_path = "depth_anything_v2.trt";
         depth_fps = 100;
         depth_colormap = 18;
         depth_mask_enabled = false;
@@ -487,7 +487,7 @@ bool Config::loadConfig(const std::string& filename)
 #endif
 
 #ifdef USE_CUDA
-    ai_model = get_string("ai_model", "sunxds_0.8.0.engine");
+    ai_model = get_string("ai_model", "sunxds_0.8.0.trt");
 #else
     ai_model = get_string("ai_model", "sunxds_0.8.0.onnx");
 #endif
@@ -533,7 +533,7 @@ bool Config::loadConfig(const std::string& filename)
 
     // Depth
     depth_inference_enabled = get_bool("depth_inference_enabled", true);
-    depth_model_path = get_string("depth_model_path", "depth_anything_v2.engine");
+    depth_model_path = get_string("depth_model_path", "depth_anything_v2.trt");
     depth_fps = get_long("depth_fps", 100);
     if (depth_fps < 0) depth_fps = 0;
     depth_colormap = get_long("depth_colormap", 18);

@@ -204,7 +204,7 @@ void PrintHelp()
         << "Usage:\n"
         << "  ai.exe --benchmark-providers [cuda] [options]\n\n"
         << "Options:\n"
-        << "  --bench-cuda-model <path>        TensorRT .engine or source .onnx model.\n"
+        << "  --bench-cuda-model <path>        TensorRT .trt or source .onnx model.\n"
         << "  --bench-model <path>             Alias used when --bench-cuda-model is omitted.\n"
         << "  --bench-image <path>             Optional image used as benchmark input.\n"
         << "  --bench-results <path>           CSV append path. Default: benchmark_results/provider_benchmark_cuda.csv.\n"
